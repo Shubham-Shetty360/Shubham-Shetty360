@@ -13,9 +13,9 @@ When a marketing task is slow or repetitive, I build a tool to automate it.
 
 ### 🧰 What I work with
 
-**Marketing:** Google Ads · Meta Ads · Lead generation · Conversion tracking · Social media · Offline activation
-**AI & automation:** Claude · AI agents · Python · Streamlit · API integrations (Microsoft Graph, WhatsApp links)
-**Web:** Building and launching websites
+- **Marketing:** Google Ads · Meta Ads · Lead generation · Conversion tracking · Social media · Offline activation
+- **AI & automation:** Claude · AI agents · Python · Streamlit · API integrations (Microsoft Graph, WhatsApp links)
+- **Web:** Building and launching websites
 
 ### 🎯 What I'm interested in
 
